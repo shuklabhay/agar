@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Users, Brain, CheckCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function Home() {
   const { isAuthenticated, isLoading } = useConvexAuth();
@@ -37,9 +37,10 @@ export default function Home() {
           Understand, don&apos;t answer.
         </h1>
         <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-          Teachers upload their assignments and notes. Students get AI-powered
-          help that teaches the right things, the right way—aligned with
-          what&apos;s actually being taught in class.
+          Agar is a school-facing software business that helps educators deploy
+          curriculum-aligned AI support at scale. Teachers upload course
+          materials, students get guided help, and administrators get visibility
+          into learning quality.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Button asChild size="lg">
@@ -54,39 +55,23 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="px-4 py-16 border-t">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl font-semibold mb-6">The Problem</h2>
-          <div className="space-y-4 text-muted-foreground">
-            <p>
-              AI tools are everywhere in education now—but they&apos;re teaching
-              students the wrong things. Generic AI tutors don&apos;t know your
-              curriculum. They give answers without proper explanation. They
-              skip steps. They overstep.
-            </p>
-            <p>
-              Meanwhile, homework has stopped being useful. When students can
-              get answers from AI, teachers lose visibility into how their
-              students are actually learning. The teacher-student connection
-              breaks down.
-            </p>
-          </div>
-        </div>
-      </section>
-
       <section className="px-4 py-16 border-t bg-muted/30">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl font-semibold mb-8">How Agar Works</h2>
+          <h2 className="text-2xl font-semibold mb-8">Product Walkthrough</h2>
+          <p className="mb-6 text-muted-foreground">
+            Agar is AI-native: AI is the core product delivery and feedback
+            loop, not an add-on feature.
+          </p>
           <div className="space-y-6">
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-medium">
                 1
               </div>
               <div>
-                <h3 className="font-medium">Teachers create class hubs</h3>
+                <h3 className="font-medium">Teachers set up class context</h3>
                 <p className="text-muted-foreground mt-1">
-                  Upload assignments, lecture notes, and curriculum materials to
-                  your class space.
+                  Upload assignments, rubrics, notes, and standards so AI help
+                  is scoped to what is actually taught.
                 </p>
               </div>
             </div>
@@ -95,10 +80,10 @@ export default function Home() {
                 2
               </div>
               <div>
-                <h3 className="font-medium">AI guides are generated</h3>
+                <h3 className="font-medium">Agar builds assignment tutors</h3>
                 <p className="text-muted-foreground mt-1">
-                  We create assignment-specific AI assistance grounded in your
-                  actual course content.
+                  Students receive question-level guidance aligned to course
+                  materials, with support calibrated for understanding.
                 </p>
               </div>
             </div>
@@ -107,10 +92,12 @@ export default function Home() {
                 3
               </div>
               <div>
-                <h3 className="font-medium">Students learn with guardrails</h3>
+                <h3 className="font-medium">
+                  Students work inside learning guardrails
+                </h3>
                 <p className="text-muted-foreground mt-1">
-                  Students get help that guides them to understanding,
-                  facilitating real learning, real accountability.
+                  The product emphasizes hints, reasoning, and progression
+                  checks instead of one-shot answer generation.
                 </p>
               </div>
             </div>
@@ -120,11 +107,11 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="font-medium">
-                  Teachers see what&apos;s happening
+                  Educators close the feedback loop
                 </h3>
                 <p className="text-muted-foreground mt-1">
-                  Get insights into how students are actually engaging with
-                  material. Homework becomes useful again.
+                  Teachers can spot confusion patterns, identify students who
+                  need help, and adjust instruction quickly.
                 </p>
               </div>
             </div>
@@ -135,44 +122,19 @@ export default function Home() {
       {/* Why Agar */}
       <section className="px-4 py-16 border-t">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl font-semibold mb-8">Why Agar</h2>
-          <div className="grid sm:grid-cols-2 gap-6">
-            <div className="flex gap-3">
-              <BookOpen className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-              <div>
-                <h3 className="font-medium">Curriculum-aligned</h3>
-                <p className="text-sm text-muted-foreground mt-1">
-                  Outside-of-class help that matches what&apos;s taught in class
-                </p>
-              </div>
-            </div>
-            <div className="flex gap-3">
-              <Users className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-              <div>
-                <h3 className="font-medium">Teacher-student connection</h3>
-                <p className="text-sm text-muted-foreground mt-1">
-                  Bridges the gap between classroom and homework
-                </p>
-              </div>
-            </div>
-            <div className="flex gap-3">
-              <Brain className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-              <div>
-                <h3 className="font-medium">Responsible AI use</h3>
-                <p className="text-sm text-muted-foreground mt-1">
-                  Enforces real learning instead of answer-giving
-                </p>
-              </div>
-            </div>
-            <div className="flex gap-3">
-              <CheckCircle className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-              <div>
-                <h3 className="font-medium">Accountability built in</h3>
-                <p className="text-sm text-muted-foreground mt-1">
-                  Teachers see how students engage with material
-                </p>
-              </div>
-            </div>
+          <h2 className="text-2xl font-semibold mb-8">Team Behind Agar</h2>
+          <div className="mb-8 flex items-center gap-4">
+            <img
+              src="https://media.licdn.com/dms/image/v2/D5603AQHWTBjqdqoyYA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1703503283847?e=1772668800&v=beta&t=cp1AdghDmOuaYBXP_ffiD3BD9P6B-bcO-Xca9mu4gTA"
+              alt="Abhay Shukla"
+              className="h-10 w-10 shrink-0 rounded-md border object-cover"
+            />
+            <p className="text-sm text-muted-foreground">
+              <span className="font-semibold text-foreground">
+                Abhay Shukla
+              </span>{" "}
+              is the sole member building Agar and learning in public.
+            </p>
           </div>
         </div>
       </section>
@@ -180,12 +142,13 @@ export default function Home() {
       {/* CTA */}
       <section className="px-4 py-16 border-t bg-muted/30">
         <div className="max-w-xl mx-auto text-center">
-          <p className="text-sm text-muted-foreground mb-2">
-            Currently in development
-          </p>
-          <h2 className="text-2xl font-semibold mb-4">Ready to try Agar?</h2>
+          <p className="text-sm text-muted-foreground mb-2">Public pilot</p>
+          <h2 className="text-2xl font-semibold mb-4">
+            Bring Agar to your program
+          </h2>
           <p className="text-muted-foreground mb-6">
-            We&apos;re building the AI-native classroom. Sign up to get started.
+            If you run classes and want curriculum-aligned AI support with
+            measurable visibility, start a pilot with your team.
           </p>
           <Button asChild size="lg">
             <Link href="/signup">
